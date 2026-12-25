@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+type: software
+title: "Benchmarking algorithms and models for student success prediction"
+authors:
+  - family-names: "Ramezani"
+    given-names: "Mohammadreza"
+repository-code: "https://github.com/reza-ramezani/Benchmarking-algorithms-models-for-student-success-prediction"
+license: MIT
+keywords:
+  - student success prediction
+  - educational data mining
+  - machine learning
+  - benchmarking
